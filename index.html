@@ -144,24 +144,30 @@
     <input type="text" name="nom" id="nom" required autocomplete="name" />
   
  <label for="prénom"> prénom: </label>
-    <input type="text" name="prénom" id="prénom" required autocomplete="/>
+    <input type="text" name="prénom" id="prénom"required autocomplete="given-name"
 
     <label for="email"> e-mail: </label>
     <input type="email" name="email" id="email" required autocomplete="email"/>
 
      <label for="téléphone"> téléphone: </label>
     <input type="tel" name="téléphone" id="téléphone"
-  pattern="0[1-9](?: [0-9]{2}){4}"
+  pattern="0[1-9][0-9]{8}"
   required />
 
     <label for="text"> sujet: </label>
     <input type="text" name="text" id="text"/>
 
-    <label for="message"> Ecrivez votre message ici </label>
-    <textarea>
-        id=message name=message
-    </textarea>
-    <button type="submit" value="Envoyer">
+<label for="message">Votre message :</label>
+<textarea
+  id="message"
+  name="message"
+  rows="5"
+  cols="50"
+  placeholder="Écrivez votre message ici..."
+  required
+></textarea>
+    
+    <button type="submit" ></button>envoyer</button>
 
 <footer>
     <div> 
